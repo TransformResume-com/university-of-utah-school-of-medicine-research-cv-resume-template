@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/university-of-utah-school-of-medicine-research-cv-resume-template?ref=github)
 
-![University of Utah School of Medicine Research CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261d3-2105-727e-bcbf-4171035b7d80/1797061240194.webp)
+![University of Utah School of Medicine Research CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261d3-2105-727e-bcbf-4171035b7d80/1797154310005.webp)
 
 [Download the sample PDF](university-of-utah-school-of-medicine-research-cv-resume-template.pdf)
 
