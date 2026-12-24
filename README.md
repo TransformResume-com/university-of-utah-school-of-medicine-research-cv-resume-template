@@ -10,6 +10,14 @@
 
 A two-page CV for medical students with a research focus. Years sit in a left column, institutions in the middle and places on the right, with thin rules under each section. Covers education, honors, research, posters, employment, leadership and hobbies.
 
+## Who this is for
+
+Students and graduates of University of Utah School of Medicine Research (UTAH) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+University of Utah School of Medicine Research resume template, University of Utah School of Medicine Research resume, University of Utah School of Medicine Research CV, UTAH resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
